@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Saphira DustOff
+GenericName=System Cleaner
+Comment=Safely free up disk space by removing junk files
+Exec=saphira-dustoff
+Icon=com.sphiradevelopers.DustOff
+Terminal=false
+Type=Application
+Categories=GTK;GNOME;System;
+Keywords=clean;cleaner;junk;cache;disk;space;logs;crash;free;
+StartupNotify=true

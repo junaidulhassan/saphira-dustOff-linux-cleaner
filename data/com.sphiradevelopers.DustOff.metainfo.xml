@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.sphiradevelopers.DustOff</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Saphira DustOff</name>
+  <summary>Free up disk space safely and intelligently</summary>
+  <developer id="com.sphiradevelopers">
+    <name>Sphira Developers</name>
+  </developer>
+  <description>
+    <p>Saphira DustOff finds caches, old logs, crash reports, leftover package settings, old Snap revisions and other junk that is safe to remove, and shows you exactly how much space it occupies before and after cleaning.</p>
+    <ul>
+      <li>Smart selection that only pre-selects items it is confident about</li>
+      <li>Live charts while scanning and cleaning</li>
+      <li>Insights about disk usage, crashes and cleanup history</li>
+      <li>Personal files, app settings and your Trash are never touched</li>
+      <li>Files in use are skipped and every path is verified before removal</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.sphiradevelopers.DustOff.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.2" date="2026-12-14">
+      <description>
+        <p>Application icon now uses a solid dark brown background.</p>
+      </description>
+    </release>
+    <release version="1.0.1" date="2026-12-14">
+      <description>
+        <p>New DustOff logo as the application icon.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-14">
+      <description>
+        <p>First release of Saphira DustOff.</p>
+      </description>
+    </release>
+  </releases>
+</component>

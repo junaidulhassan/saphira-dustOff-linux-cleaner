@@ -1,0 +1,23 @@
+[package]
+name = "saphira-dustoff"
+version = "1.0.2"
+edition = "2021"
+authors = ["Junaid Ul Hassan", "Tashfeen Raza", "Ubaid Ur Rehman"]
+description = "Intelligent, safe system cleaner for Ubuntu"
+license = "GPL-3.0-or-later"
+rust-version = "1.80"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+pangocairo = "0.22"
+async-channel = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

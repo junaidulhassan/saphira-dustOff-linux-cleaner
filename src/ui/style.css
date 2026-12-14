@@ -1,0 +1,127 @@
+.dust-card {
+  padding: 20px 22px;
+  border-radius: 16px;
+}
+
+.hero-card {
+  padding: 28px 34px;
+}
+
+.hero-title {
+  font-size: 22pt;
+  font-weight: 800;
+}
+
+.big-number {
+  font-size: 34pt;
+  font-weight: 800;
+  font-feature-settings: "tnum";
+}
+
+.stat-value {
+  font-size: 18pt;
+  font-weight: 800;
+  font-feature-settings: "tnum";
+}
+
+.stat-icon {
+  color: @accent_color;
+}
+
+.numeric {
+  font-feature-settings: "tnum";
+}
+
+.badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 8.5pt;
+  font-weight: 700;
+}
+
+.risk-safe,
+.health-good {
+  background-color: alpha(@success_color, 0.14);
+  color: @success_color;
+}
+
+.risk-low,
+.health-fair {
+  background-color: alpha(@warning_color, 0.16);
+  color: @warning_color;
+}
+
+.risk-review {
+  background-color: alpha(@accent_color, 0.14);
+  color: @accent_color;
+}
+
+.health-critical {
+  background-color: alpha(@error_color, 0.14);
+  color: @error_color;
+}
+
+.path-label {
+  font-family: monospace;
+  font-size: 8.5pt;
+}
+
+.footer-bar {
+  padding: 10px 18px;
+  background-color: alpha(@view_bg_color, 0.6);
+}
+
+.icon-bubble {
+  border-radius: 999px;
+  min-width: 34px;
+  min-height: 34px;
+}
+
+.icon-bubble.good {
+  background-color: alpha(@success_color, 0.14);
+  color: @success_color;
+}
+
+.icon-bubble.info {
+  background-color: alpha(@accent_color, 0.14);
+  color: @accent_color;
+}
+
+.icon-bubble.warning {
+  background-color: alpha(@warning_color, 0.18);
+  color: @warning_color;
+}
+
+.icon-bubble.neutral {
+  background-color: alpha(currentColor, 0.08);
+}
+
+.summary-icon {
+  color: @success_color;
+}
+
+.smart-pick {
+  color: @accent_color;
+}
+
+.lock-icon {
+  opacity: 0.6;
+}
+
+.scan-status-row .title {
+  font-weight: 600;
+}
+
+.note-row {
+  background-color: alpha(@accent_color, 0.06);
+}
+
+.clean-row-title {
+  font-weight: 600;
+}
+
+.clean-progress trough,
+.clean-progress progress {
+  min-height: 8px;
+  border-radius: 999px;
+}

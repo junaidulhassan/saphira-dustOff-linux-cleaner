@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Saphira DustOff
+Upstream-Contact: Sphira Developers
+
+Files: *
+Copyright: 2026 Sphira Developers (Junaid Ul Hassan, Tashfeen Raza, Ubaid Ur Rehman)
+License: GPL-3.0-or-later
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.
