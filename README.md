@@ -7,6 +7,10 @@ DustOff finds files that only take up space: stale caches, old logs, crash repor
 **Organization:** Sphira Developers
 **Coded by:** Junaid Ul Hassan · Tashfeen Raza · Ubaid Ur Rehman
 
+<p align="center">
+  <img src="docs/screenshots/results.png" alt="Scan results with a donut chart of reclaimable space by category and a reviewable list of found items" width="820">
+</p>
+
 ---
 
 ## Install
@@ -20,6 +24,60 @@ Open **Saphira DustOff** from the app grid, or run `saphira-dustoff`.
 Requirements: Ubuntu 24.04 or newer (GTK ≥ 4.14, libadwaita ≥ 1.5). The package pulls in its dependencies automatically.
 
 To uninstall: `sudo apt remove saphira-dustoff`
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/overview.png" alt="Overview page with a disk usage ring, reclaimable space, all-time reclaimed space, last cleanup and Trash size">
+      <p align="center"><b>Overview</b><br>Disk health, reclaimable space and the built-in safeguards at a glance</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/scanning.png" alt="Live scan with a radar sweep, running total and per-category status">
+      <p align="center"><b>Live scan</b><br>A radar sweep, a running total and the status of each category</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/results-details.png" alt="Browser Cache category expanded to show Firefox and Google Chrome with recommended stars">
+      <p align="center"><b>Review every item</b><br>Expand a category to see each item, its reason and its size</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/confirm.png" alt="Confirmation dialog asking to clean up 2.0 GB">
+      <p align="center"><b>Confirm before cleaning</b><br>Nothing is removed until you confirm</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/cleaning.png" alt="Cleaning in progress with a progress ring, a live chart of space freed over time and per-category progress bars">
+      <p align="center"><b>Cleaning</b><br>A progress ring, a live chart of space freed and progress for each category</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/summary.png" alt="Summary showing 2.0 GB freed, reclaimable space before and after, and disk usage before and after">
+      <p align="center"><b>Before and after</b><br>Space freed, reclaimable space and disk usage before and after cleaning</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/insights.png" alt="Insights page with disk composition, reclaimable space by category and cleanup history">
+      <p align="center"><b>Insights</b><br>Disk composition, reclaimable space by category and cleanup history</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dark-results.png" alt="Scan results in dark mode">
+      <p align="center"><b>Dark mode</b><br>Follows the system style, with charts tuned for dark backgrounds</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/screenshots/dark-preferences.png" alt="Preferences dialog with idle-age settings, selection options and the always-protected list">
+      <p align="center"><b>Preferences</b><br>Idle-age thresholds, selection behavior and the list of always-protected locations</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ---
 
@@ -127,32 +185,6 @@ cargo test                # safety guard tests
 ```
 
 Set `MAINTAINER="Name <email>"` before running `build-deb.sh` to stamp your own maintainer field.
-
-### Project structure
-
-```
-src/
-├── main.rs              entry point, CLI flags, privileged-helper dispatch
-├── app.rs               application setup and keyboard accelerators
-├── engine/              all logic, no UI code
-│   ├── safety.rs        allow-list zones, protected paths, symlink checks (+ tests)
-│   ├── scanner/         scan engine; user.rs (home and temp) and system.rs (apt, logs, snaps, crashes)
-│   ├── cleaner.rs       removal engine, empty-folder pruning, pkexec hand-off
-│   ├── helper.rs        root helper that re-validates every task
-│   ├── insights.rs      plain-language observations
-│   ├── apps.rs          installed-application index for leftover detection
-│   ├── thumbnails.rs    PNG source-URI reader for orphaned previews
-│   ├── procfs.rs        open files and running processes
-│   ├── disk.rs, walker.rs, format.rs, model.rs, store.rs
-└── ui/
-    ├── window.rs        window, menu, actions, About and shortcut dialogs
-    ├── overview.rs, cleaner_page.rs, results.rs, insights_page.rs, preferences.rs
-    ├── widgets.rs, style.css
-    └── charts/          ring, radar, donut, bar, column, stacked and live area charts
-data/                    desktop entry, AppStream metainfo, polkit policy, icon
-packaging/copyright
-build-deb.sh
-```
 
 ---
 
